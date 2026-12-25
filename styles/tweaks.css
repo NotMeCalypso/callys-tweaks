@@ -1,0 +1,237 @@
+.ct-hidden {
+  display: none !important;
+}
+
+/* Pin button, left side of the window header */
+.window-header .ct-pin {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 6px;
+  cursor: pointer;
+  opacity: 0.75;
+  color: inherit;
+  text-decoration: none;
+}
+
+.window-header .ct-pin i {
+  pointer-events: none;
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+
+.window-header .ct-pin:hover {
+  opacity: 1;
+}
+
+.window-header .ct-pin.ct-pinned {
+  opacity: 1;
+  color: var(--color-warm-2, #ff6400);
+}
+
+.window-header .ct-pin.ct-pinned i {
+  transform: rotate(0deg);
+}
+
+/* Three-dots button and menu for windows without a built-in header menu */
+.window-header .ct-toggle {
+  cursor: pointer;
+  flex: 0 0 auto;
+  padding: 0 4px;
+  color: inherit;
+}
+
+.ct-menu {
+  position: fixed;
+  z-index: 100000;
+  min-width: 200px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: rgba(20, 20, 22, 0.98);
+  border: 1px solid #3b3b40;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+  color: #e8e2d4;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ct-menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ct-menu li i {
+  width: 1.3em;
+  text-align: center;
+}
+
+.ct-menu li:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Express creation: drop highlight and dialog preview */
+.ct-drop {
+  outline: 2px dashed var(--color-warm-2, #ff6400);
+  outline-offset: -4px;
+}
+
+.ct-express-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 160px;
+  margin: 0 auto 8px;
+  object-fit: contain;
+  border: none;
+}
+
+/* Directory header buttons */
+.ct-dir-btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* Module management toolbar */
+.ct-bulk {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  margin: 4px 0;
+}
+
+.ct-bulk button {
+  width: auto;
+  flex: 0 0 auto;
+  line-height: 1.6;
+}
+
+.ct-bulk .ct-bulk-presets {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.ct-bulk-list {
+  user-select: none;
+}
+
+/* Asset browser */
+.ct-asset-browser .window-content {
+  padding: 8px;
+}
+
+.ct-ab {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+}
+
+.ct-ab-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.ct-ab-tabs button {
+  flex: 1;
+}
+
+.ct-ab-tabs button.active {
+  box-shadow: inset 0 -3px 0 var(--color-warm-2, #ff6400);
+}
+
+.ct-ab-folders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.ct-ab-folders button {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.ct-ab-folders input[type="search"] {
+  flex: 1 1 120px;
+  min-width: 100px;
+}
+
+.ct-ab-chip {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 1px 8px;
+  border: 1px solid #666;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.ct-ab-chip a {
+  cursor: pointer;
+}
+
+.ct-ab-grid {
+  flex: 1;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 6px;
+  align-content: start;
+}
+
+.ct-ab-grid figure {
+  margin: 0;
+  padding: 4px;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: grab;
+  content-visibility: auto;
+  contain-intrinsic-size: 96px 120px;
+}
+
+.ct-ab-grid figure:hover {
+  border-color: var(--color-warm-2, #ff6400);
+}
+
+.ct-ab-grid figure[hidden] {
+  display: none;
+}
+
+.ct-ab-grid img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  border: none;
+}
+
+.ct-ab-grid figcaption {
+  font-size: 10px;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ct-ab-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.ct-ab-hint {
+  margin: 0;
+  font-size: 11px;
+  opacity: 0.7;
+}
