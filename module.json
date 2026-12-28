@@ -1,8 +1,8 @@
 {
   "id": "callys-tweaks",
   "title": "Cally's Tweaks",
-  "description": "Small quality-of-life tweaks, each switchable in settings: header button menu, window pin, actor/scene express creation from images, asset browser, bulk scene import, item portrait drag and drop, module management toolbar, and an optional GM tab.",
-  "version": "1.5.1",
+  "description": "Small quality-of-life tweaks, each switchable in settings: header button menu, window pin, actor/scene express creation from images, asset browser, bulk scene import, item portrait drag and drop, module management toolbar, and optional GM tab and character selection.",
+  "version": "1.7.0",
   "authors": [
     {
       "name": "NotMe"
@@ -17,7 +17,10 @@
   ],
   "styles": [
     "styles/tweaks.css",
-    "styles/gm-tab.css"
+    "styles/gm-tab.css",
+    "styles/charsel-fonts.css",
+    "styles/charsel.css",
+    "styles/charsel-themes.css"
   ],
   "languages": [
     {
@@ -28,6 +31,7 @@
   ],
   "url": "https://github.com/NotMeCalypso/callys-tweaks",
   "manifest": "https://github.com/NotMeCalypso/callys-tweaks/releases/latest/download/module.json",
-  "download": "https://github.com/NotMeCalypso/callys-tweaks/releases/download/v1.5.1/callys-tweaks-1.5.1.zip",
-  "bugs": "https://github.com/NotMeCalypso/callys-tweaks/issues"
+  "download": "https://github.com/NotMeCalypso/callys-tweaks/releases/download/v1.7.0/callys-tweaks-1.7.0.zip",
+  "bugs": "https://github.com/NotMeCalypso/callys-tweaks/issues",
+  "socket": true
 }

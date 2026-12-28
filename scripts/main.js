@@ -3,6 +3,7 @@ import { initExpress } from "./express.mjs";
 import { initAssetBrowser } from "./asset-browser.mjs";
 import { initBulkSelect } from "./bulk-select.mjs";
 import { initItemPortraits } from "./item-portraits.mjs";
+import { initCharacterSelection, readyCharacterSelection } from "./character-selection/index.mjs";
 
 const MODULE_ID = "callys-tweaks";
 const KEEP_ACTIONS = new Set(["close", "minimize", "maximize", "toggleControls", "copyUuid"]);
@@ -47,7 +48,8 @@ Hooks.once("init", () => {
     ["express", initExpress],
     ["asset browser", initAssetBrowser],
     ["bulk select", initBulkSelect],
-    ["item portraits", initItemPortraits]
+    ["item portraits", initItemPortraits],
+    ["character selection", initCharacterSelection]
   ]) {
     try {
       fn();
@@ -90,6 +92,7 @@ Hooks.once("ready", () => {
   }).observe(document.body, { childList: true, subtree: true });
 
   readyGmTab().catch((err) => console.error(`${MODULE_ID} | GM tab failed`, err));
+  readyCharacterSelection().catch((err) => console.error(`${MODULE_ID} | character selection failed`, err));
 });
 
 function process(app) {

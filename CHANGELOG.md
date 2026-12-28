@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.7.0
+- Character selection: new **New Character** button for players, enabled by the GM (in setup, or live in the control window). Automatically creates the actor, gives the player ownership, sets others' access (default Observer) and assigns it as their character; the name prompt defaults to "<player>'s character"
+- A selection can now start with no characters on offer when new characters are allowed
+- Character selection: the GM can show the selection window again to all players, or to one player, if it was closed by accident
+
+## 1.6.0
+- New optional feature: **Character selection**, merged in from the standalone Character Selection module (v0.3.3). Off by default; switch it on in the module settings (needs a reload)
+  - Includes setup, control and player windows, the seven themes and bundled fonts
+  - Settings from the standalone module are copied over once when the feature is first switched on
+  - If the standalone module is still active, the built-in one stays off and the GM gets a warning
+
 ## 1.5.1
 - Fixed: scenes created from images (scene express, bulk import, asset browser) now get their background image; Foundry v14 stores it on the scene level
 

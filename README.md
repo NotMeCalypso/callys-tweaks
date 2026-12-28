@@ -9,6 +9,7 @@ Small quality-of-life tweaks for Foundry VTT (v14). Each tweak has its own on/of
 - **Asset browser:** an "Assets" button in the Actors and Scenes tabs; browse image folders and drag images to create actors, place tokens, replace actor images or create scenes.
 - **Item portraits:** drag images onto item sheet portraits; Tokenizer on click when supported.
 - **Module management toolbar:** select all / invert, shift-click ranges and presets in the Manage Modules window.
+- **Character selection (off by default):** the GM offers characters, players browse and choose, ownership is assigned automatically; themed windows.
 - **GM tab (off by default):** a GM tab in the right sidebar with an HTML wrapper, scene journals, clocks & counters, bundling of other sidebar tabs and a plug-in API.
 
 ## Install

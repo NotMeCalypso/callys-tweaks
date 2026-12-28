@@ -1,6 +1,6 @@
 # Features
 
-Current version: 1.5.1
+Current version: 1.7.0
 
 Requires Foundry VTT v14.
 
@@ -53,6 +53,22 @@ Requires Foundry VTT v14.
 - Toolbar in the Manage Modules window: select all, deselect all and invert (visible modules only)
 - Shift-click range selection of modules
 - Saved presets: save the current set of ticked modules under a name, apply or delete it later
+
+## Character selection (setting: Character selection, off by default)
+Ported from the standalone Character Selection module (v0.3.3). World setting; needs a reload.
+- "Character Selection" button in the Actors tab header
+- GM setup window: choose which actors are offered (drag from the sidebar or pick from a list) and write a short description for each; save, or save and start in one click
+- GM control window during a selection: every player and the character they currently hold; conclude (assigns ownership and each player's assigned character) or cancel; setup is locked while a selection runs
+- Player window: browse the offered characters, open their sheets, select or undo; taken characters show who chose them and two players cannot hold the same one
+- Themes for all players: Default, Fantasy, Sci-Fi, Cyberpunk, Fighting Game, JRPG, Retro 8-bit, with bundled open-licensed fonts (see `fonts/README.md`)
+- **New Character (GM enables it):** a setup option, also switchable live in the control window. Players then get a New Character button
+  - A prompt asks for a name; leaving it empty (or pressing Enter on an empty field) names it "<player>'s character"; Enter confirms
+  - The GM's connected client creates the actor (type chosen in setup), makes it owned by that player, sets everyone else's access (default Observer, configurable) and assigns it as the player's character
+  - The prompt and the player's selection window close when it is done; each player can create one character per selection
+  - A selection can start with no characters on offer when new characters are allowed; players then see only a large New Character button
+- **Bring the window back:** the control window has a "Show window to all players" button and a per-player button to reopen the selection window for someone who closed it
+- Uses module sockets so a connected GM processes player choices
+- If the standalone module is also active, the built-in one stays off and the GM is warned; the standalone module's settings are copied over once
 
 ## GM tab (setting: GM tab, off by default)
 Ported from the standalone GM Tab module (v0.3.3). A GM tab in the right-hand sidebar, GM only; player-facing parts (the tracker display) work for everyone. Switching it on or off needs a reload and is a world setting.
